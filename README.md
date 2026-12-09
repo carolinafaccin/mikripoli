@@ -85,7 +85,6 @@ src/mikripoli/
   brand.py             visual identity (colors, palettes, Source Code Pro, layout); copied
                        from the author's brand repository, do not edit here
 tests/                 synthetic unit tests
-assets/fonts/          Source Code Pro (SIL OFL)
 ```
 
 ## Credits
