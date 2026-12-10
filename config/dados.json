@@ -1,14 +1,14 @@
 {
-  "conjuntos": {
+  "datasets": {
     "base": {
-      "padrao": true,
-      "ler": [
+      "default": true,
+      "read": [
         "sources/_projetos/rio_pardo_enchentes_2024/shp/rs_hid_trecho_massa_dagua_a_ibge.*",
         "sources/ibge/censo/2010/setores_censitarios_rs/t0",
         "sources/ibge/censo/2010/universo_rs/t0",
         "outputs/mikripoli"
       ],
-      "escrever": [
+      "write": [
         "outputs/mikripoli"
       ]
     }
