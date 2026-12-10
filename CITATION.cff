@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the publication below."
+title: "MIKRIPOLI: three small cities of Rio Grande do Sul in the 2010 census"
+authors:
+  - family-names: Faccin
+    given-names: Carolina
+repository-code: "https://github.com/carolinafaccin/mikripoli"
+license: GPL-3.0
+preferred-citation:
+  type: article
+  title: "Morfologia urbana, pequenas cidades e desenvolvimento regional na Região Intermediária de Santa Cruz do Sul e Lajeado-RS-Brasil"
+  authors:
+    - family-names: Silveira
+      given-names: R. L. L.
+    - family-names: Faccin
+      given-names: Carolina
+    - family-names: Detoni
+      given-names: L. P.
+    - family-names: Silva
+      given-names: P. J. R.
+  journal: "Redes"
+  year: 2024
+  url: "https://online.unisc.br/seer/index.php/redes/article/view/19899"
